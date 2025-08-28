@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual env
+venv/
+
+# SQLite DB
+*.db
+
+# VSCode
+.vscode/
+
+# Test logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
